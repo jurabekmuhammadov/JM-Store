@@ -1,0 +1,110 @@
+@import '../../styles/variables';
+@import '../../styles/mixins';
+@import '../../styles/globals';
+
+header {
+    .black-friday {
+        position: fixed;
+        width: 100%;
+        top: 0;
+        .black-friday-content {
+            padding-top: 6px;
+            padding-bottom: 6px;
+            background-color: $gray900;
+            position: relative;
+            .close-btn {
+                cursor: pointer;
+                position: absolute;
+                top: 100%;
+                right: 0;
+                border: none;
+                background-color: $gray800;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 2px 4px;
+
+                .x-arrow {
+                    font-size: 16px;
+                    font-weight: 600;
+                    color: white;
+                    @include responsive(md) {
+                        font-size: 14px;
+                    }
+                }
+                &:hover {
+                    .x-arrow {
+                        color: $warning500;
+                    }
+                }
+            }
+            .container {
+                display: flex;
+                align-items: center;
+                justify-content: space-between; 
+                .logo img {
+                    width: 50px;
+                    @include responsive(md) {
+                        width: 40px;
+                    }
+                }
+                .content {
+                    display: flex;
+                    align-items: center;
+                    gap: 5px;
+                    @include responsive(md) {
+                        gap: 3px;
+                    }
+                    & .up-to, .off {
+                        font-size: 14px;
+                        font-weight: 600;
+                        color: white;
+                        @include responsive(md) {
+                            font-size: 12px;
+                        }
+                    }
+                    & .perc {
+                        font-size: 30px;
+                        font-weight: 600;
+                        color: $warning500;
+                        @include responsive(md) {
+                            font-size: 25px;
+                    }
+                }
+                }
+                .shop-now-btn {
+                    padding: 8px 12px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    text-decoration: none;
+                    text-transform: uppercase;
+                    font-size: 13px;
+                    font-weight: 600;
+                    color: $gray900;
+                    border-radius: 4px;
+                    gap: 3px;
+                    background-color: $warning500;
+                    &:hover {
+                        background-color: darken($warning500, 10%);
+                    }
+                    .arrow-right {
+                        font-size: 14px;
+                        font-weight: 600;
+                        color: $gray900;
+                        @include responsive (md) {
+                        font-size: 12px;
+                    }
+                    }
+                    @include responsive (md) {
+                        padding: 6px 8px;
+                        font-size: 11px;
+                    }
+                }
+            }
+        }
+    }
+    .black-friday-closed {
+        display: none;
+    }
+}

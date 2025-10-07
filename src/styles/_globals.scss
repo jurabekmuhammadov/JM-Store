@@ -1,0 +1,14 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: $light;
+  color: $dark;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: $container-width;
+  margin: 0 auto;
+  padding-inline: 8px;
+}
